@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Top up game favoritmu dengan proses mudah melalui WhatsApp.">
+  <title>RAVLY STORE — Top Up Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> Layanan pemesanan online • Admin siap membantu</div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Beranda Ravly Store">
+      <!-- GANTI assets/logo.webp dengan nama file logo milikmu jika ingin memakai logo lain -->
+      <img src="assets/logo.webp" alt="Logo toko" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="brand-fallback">RAVLY<span>STORE</span></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#beranda">Beranda</a><a href="#games">Top Up Game</a><a href="#cara">Cara Order</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-link" href="#cek-pesanan">Cek Pesanan</a>
+      <a class="header-cta" href="#games">Top Up Sekarang <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="beranda">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-track" id="heroTrack">
+          <!-- GANTI nama file banner di bawah sesuai gambar milikmu. Taruh file di folder assets. -->
+          <article class="hero-slide active"><img src="assets/banner-1.jpg" alt="Banner promosi 1" onerror="this.src='https://placehold.co/1400x520/16263b/ffffff?text=BANNER+PROMO+1'"><div class="hero-copy"><span class="eyebrow">WELCOME TO RAVLY STORE</span><h1>TOP UP GAME<br><em>FAVORITMU!</em></h1><p>Praktis, aman, dan mudah melalui WhatsApp.</p><a href="#games" class="primary-btn">Cari Game <b>→</b></a></div></article>
+          <article class="hero-slide"><img src="assets/banner-2.jpg" alt="Banner promosi 2" onerror="this.src='https://placehold.co/1400x520/203b39/ffffff?text=LAYANAN+TOP+UP+24+JAM'"><div class="hero-copy"><span class="eyebrow">FAST • EASY • FRIENDLY</span><h2>ISI ULANG<br><em>JADI MUDAH</em></h2><p>Pilih produk, isi data akun, lalu lanjutkan ke admin.</p><a href="#cara" class="primary-btn">Cara Order <b>→</b></a></div></article>
+          <article class="hero-slide"><img src="assets/banner-3.jpg" alt="Banner promosi 3" onerror="this.src='https://placehold.co/1400x520/382b50/ffffff?text=PROMO+SPESIAL'"><div class="hero-copy"><span class="eyebrow">PROMO PILIHAN</span><h2>WAKTUNYA<br><em>LEVEL UP!</em></h2><p>Temukan paket top up yang kamu butuhkan.</p><a href="#games" class="primary-btn">Lihat Produk <b>→</b></a></div></article>
+        </div>
+        <button class="slider-arrow prev" id="prevSlide" aria-label="Banner sebelumnya">‹</button>
+        <button class="slider-arrow next" id="nextSlide" aria-label="Banner berikutnya">›</button>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </section>
+
+    <section class="quick-strip wrap">
+      <div><span class="quick-icon">⚡</span><div><b>Proses praktis</b><small>Order langsung ke admin</small></div></div>
+      <div><span class="quick-icon">🛡️</span><div><b>Data lebih terarah</b><small>Detail pesanan tercatat</small></div></div>
+      <div><span class="quick-icon">💬</span><div><b>Bantuan admin</b><small>Konfirmasi melalui WhatsApp</small></div></div>
+    </section>
+
+    <section class="section wrap" id="games">
+      <div class="section-heading"><div><span class="section-kicker">PILIH GAME</span><h2>Produk <em>Populer</em></h2><p>Pilih game untuk melihat pilihan nominal top up.</p></div><div class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Cari game..."></div></div>
+      <div class="game-grid" id="gameGrid"></div>
+    </section>
+
+    <section class="section how-section" id="cara">
+      <div class="wrap">
+        <div class="section-heading centered"><div><span class="section-kicker">SIMPLE CHECKOUT</span><h2>Cara <em>Order</em></h2><p>Ikuti tiga langkah mudah berikut.</p></div></div>
+        <div class="steps">
+          <article><span>01</span><div class="step-icon">🎮</div><h3>Pilih game</h3><p>Pilih game dan nominal top up yang kamu inginkan.</p></article>
+          <article><span>02</span><div class="step-icon">📝</div><h3>Isi data</h3><p>Masukkan User ID, Zone ID/server, dan kontak bila diperlukan.</p></article>
+          <article><span>03</span><div class="step-icon">💬</div><h3>Lanjut WhatsApp</h3><p>Pesanan dikirim ke WhatsApp admin untuk konfirmasi dan pembayaran.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap order-check" id="cek-pesanan">
+      <div><span class="section-kicker">BUTUH BANTUAN?</span><h2>Sudah melakukan order?</h2><p>Hubungi admin melalui WhatsApp dan sertakan nama serta detail pesananmu.</p></div>
+      <a class="primary-btn" id="helpWhatsapp" href="#" target="_blank" rel="noopener">Hubungi Admin ↗</a>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="#">RAVLY STORE</a><p>© <span id="year"></span> Ravly Store. Top up game favoritmu.</p><span>Order diproses setelah dikonfirmasi admin.</span></div></footer>
+
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+    <section class="order-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Tutup">×</button>
+      <span class="section-kicker">FORM PEMESANAN</span><h2 id="modalTitle">Top Up Game</h2><p class="modal-subtitle" id="modalSubtitle">Pilih nominal dan isi data akun.</p>
+      <form id="orderForm">
+        <label for="packageSelect">Pilih nominal / produk</label><select id="packageSelect" required></select>
+        <div class="field-row"><div><label for="userId">User ID</label><input id="userId" required placeholder="Masukkan User ID"></div><div id="zoneField"><label for="zoneId">Zone ID / Server</label><input id="zoneId" placeholder="Masukkan Zone ID"></div></div>
+        <label for="nickname">Nickname (opsional)</label><input id="nickname" placeholder="Nama dalam game">
+        <label for="buyerContact">Kontak pembeli (opsional)</label><input id="buyerContact" placeholder="Nomor WhatsApp kamu">
+        <div class="order-total"><span>Total pilihan</span><strong id="selectedPrice">Pilih nominal</strong></div>
+        <p class="safe-note">Pastikan User ID dan server benar. Jangan pernah mengirim password atau kode OTP akun.</p>
+        <button class="primary-btn submit-btn" type="submit">Lanjutkan ke WhatsApp <span>↗</span></button>
+      </form>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
